@@ -2,6 +2,7 @@
 1.Ik kan uitleggenwat NodeJS isen waarvoorhet gebruikt wordt 3
 
 2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 3
+
 In package.json staat info over je project, zoals welke packages je gebruikt. Ik heb daar dingen aangepast.
 
 3.Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js 3
