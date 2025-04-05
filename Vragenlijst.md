@@ -56,7 +56,11 @@ GET is om iets op te halen, POST om iets te sturen.
 Ik weet dat dit kan, maar ik heb het nog niet goed geoefend.
 
 21.Ik snap wat het async key word doet in Java Scriptcode 0
+
 22.Ik weet wat het doel is van eentry/catch block en kan het gebruiken bij het parsen van JSON 0
+
 23.Ik begrijphet verschil tussenclient-side JavaScript enserver-side JavaScript en wanneer ik welkehet handigst inkan zetten 0
+
 24.Ik kan formulierdata die is ge-POSTopslaan ineen variabele op de server en gebruiken bijhet renderenvan een pagina 0
+
 25.Ik kan formulierdata die is ge-POST door middelvan een POST of PATCHHTTP request opslaan in de REST API 0
