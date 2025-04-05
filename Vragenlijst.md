@@ -1,13 +1,17 @@
 
 1.Ik kan uitleggenwat NodeJS isen waarvoorhet gebruikt wordt 3
+Met Node.js kan je JavaScript gebruiken op de server
 
-2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 3
+2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 2
+In package.json staat info over je project, zoals welke packages/style/scrpit je gebruikt.
 
-In package.json staat info over je project, zoals welke packages je gebruikt. Ik heb daar dingen aangepast.
+
 
 3.Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js 3
+Ik weet hoe ik mijn project start en stop met de terminal. npm install/npm start
 
-4.Ik kan met commando’s in de terminal een NodeJSproject stoppen en starten 3
+4.Ik kan met commando’s in de terminal een NodeJS project stoppen en starten 3
+stop: Ctrl C/  start: npm start
 
 5.Ik weet waarom ik mijn NodeJSproject regelmatig moet herstarten en kan dit uitleggen 3
 Als je code verandert, moet je de server opnieuw starten om de nieuwe versie te zien.
