@@ -1,25 +1,72 @@
-Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt
-Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt
-Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
-Ik kan met commando’s in de terminal een NodeJS project stoppen en starten
-Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen
-Ik heb een strategie voor debuggen in NodeJS
-Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen
-Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
-Ik weet wat request en response argumenten zijn in een functie voor het laden van data
-Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
-Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken
-Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina
-Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken
-Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view
-Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen
-Ik kan in Liquid een controle maken waarmee een image niet getoond wordt als deze niet in de database is ingevuld
-Ik heb een strategie voor debuggen in Liquid
-Ik kan data fetchen uit een REST API
-Ik snap het verschil tussen HTTP requests van de methodes GET en POST
-Ik kan data uit een REST API filteren of sorteren
-Ik snap wat het async keyword doet in JavaScript code
-Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
-Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
-Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina
-Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API
+
+1.Ik kan uitleggenwat NodeJS isen waarvoorhet gebruikt wordt 3
+Met Node.js kan je JavaScript gebruiken op de server
+
+2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 2
+In package.json staat info over je project, zoals welke packages/style/scrpit je gebruikt.
+
+
+
+3.Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js 3
+Ik weet hoe ik mijn project start en stop met de terminal. npm install/npm start
+
+4.Ik kan met commando’s in de terminal een NodeJS project stoppen en starten 3
+stop: Ctrl C/  start: npm start
+
+5.Ik weet waarom ik mijn NodeJSproject regelmatig moet herstarten en kan dit uitleggen 3
+Als je code verandert, moet je de server opnieuw starten om de nieuwe versie te zien.
+
+6.Ik heb een strategie voor debuggen inNodeJS 3
+Ik probeer soms dingen uit met console.log, 
+ 
+7.Ik kan uitleggen wat Express.js doet en waaromhet nodig is om met NodeJS eenwebsite te bouwen 3
+Express maakt het makkelijk om een website te bouwen met Node. Je kan er routes en views mee maken.
+
+8.Ik weet wat routes zijn en kan zelf een nieuweroute aanmaken 3
+Routes zijn pages in je site, zoals /index /detail-page. Ik heb zelf een nieuwe gemaak
+
+9.Ik weet wat request enresponse argumenten zijn in een functie voor het laden van data 3
+Request is wat de gebruiker stuurt. Response is wat de server terugstuurt.
+
+10.Ik heb gebruik gemaakt van een request parameter om specifieke data teladen 3
+ 
+11.Ik kan uitleggenwat Liquid doet en waarom het nodig is om met Express.js een website te maken 3
+Liquid is een systeem om HTML met data te vullen. Handig voor dynamische pagina’s.
+
+12.Ik weet hoe ik data naar Liquid verstuur omdit te gebruiken bijhet renderenvan een pagina 3
+Ik gebruik res.render om data naar Liquid te sturen.
+
+13.Ik weet hoe ik Liquid filters toe kan passenenwaarikkanvindenhoe die werken 3
+Ik weet dat filters dingen kunnen veranderen, maar ik heb het nog weinig gebruikt.
+
+14.Ik heb een nieuweroute gemaakt en nieuwedata meegegeven aan eenLiquid view 3
+Ik heb een route gemaakt en data doorgestuurd naar een Liquid pagina.
+
+15.Ik weet waar een for each loop voor gebruikt wordt en pashet toe in eenLiquid view om HTML te renderen 3
+Ik weet hoe je een lijst laat zien met for in Liquid. Ik heb het al gebruikt.
+
+16.Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld 3
+
+
+17.Ik heb een strategie voor debuggen in Liquid 3
+Ik laat data zien met {person | jons} om te kijken of het klopt.
+ 
+18.Ik kan data fetchen uit een REST API 3
+Ik heb het geprobeerd, maar ik snap het nog niet helemaal.
+
+19.Ik snap het verschil tussen HTTP requests van de methodes GET en POST 1
+GET is om iets op te halen, POST om iets te sturen.
+
+20.Ik kan data uit een REST API filteren of sorteren 1
+Ik weet dat dit kan, maar ik heb het nog niet goed geoefend.
+
+21.Ik snap wat het async key word doet in Java Scriptcode 1
+
+22.Ik weet wat het doel is van eentry/catch block en kan het gebruiken bij het parsen van JSON 2
+
+23.Ik begrijphet verschil tussenclient-side JavaScript enserver-side JavaScript en wanneer ik welkehet handigst inkan zetten 0
+
+24.Ik kan formulierdata die is ge-POSTopslaan ineen variabele op de server en gebruiken bijhet renderenvan een pagina 2
+Ik denk dat ik nog wat meer oefening nodig heb met de POST-methode
+
+25.Ik kan formulierdata die is ge-POST door middelvan een POST of PATCHHTTP request opslaan in de REST API 2
