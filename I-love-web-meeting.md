@@ -1,11 +1,11 @@
-### Vasilis van Gemert
+# Vasilis van Gemert
 Vasilis talked about how the web used to be more playful and strange in a good way. He showed how he mixes web and art in his work. His graduation project was a good example of that. He believes that the web is a space for creativity.
 
 What I learned: Be bold. Don’t be afraid trying odd or artistic approaches on the web.
 
 ***
 
-### Nicolas Garnier
+# Nicolas Garnier
 Nicolas showed one of his websites that he had created for an architecture business. It was like a tour that led you through all their projects with smooth animations.
 
 What I learned: Animation assists with conveying a message and injecting fun and intriguing elements into websites for users.
@@ -83,6 +83,34 @@ He recently began working on Polypane for iPad.
 What I learned: Side projects are incredibly valuable. They get you practicing, learning, and sometimes even create enormous opportunities — even a fulltime product like Polypane.
 
 
+***
+# Niels Leenheer
+
+Niels gave a talk about browsers and how HTML works behind the scenes.
+
+What I learned:
+Browsers simply ignore elements they don’t recognize — and don’t even display an error.
+
+It scans the file character by character and tokenizes it into tag names, attribute names, and attribute values.
+
+Certain outdated HTML tags such as <blink> don't work anymore with current browsers.
+***
+
+
+# Kalok Yeung
+
+Kalok is an independent creative director and designer. In his presentation, he demonstrated how design could create human and emotive websites.
+
+What I learned:
+Oxytocin (the "hug hormone") is released by animations – they cause people to feel more bonded.
+
+Soft UI involves the use of rounded corners and extensive use of whitespace to create a serene look.
+
+Motion matters: smooth hover animations and reusable animated elements create a fluid experience.
+
+Tactile matters too – smooth scrolling animations and nice sound effects can extend interaction experience.
+
+Make content brief and scannable – reveal most important information first, not large text blocks.
 
 
 
@@ -92,4 +120,4 @@ What I learned: Side projects are incredibly valuable. They get you practicing, 
 
 
 
-
+***
