@@ -41,8 +41,9 @@
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen 2 pntBijv.
  met WebPageTest of Lighthouse. Ik check render speed en optimaliseer.
 
-12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 3 pntBijv.
- met loading states, animaties en fallback HTML.
+12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 2 pnt
+> Ik begrijp het idee achter progressive enhancement en pas bijvoorbeeld loading states en fallback HTML toe. Maar ik wil hier nog verder in groeien, vooral in het gebruiken van dingen zoals @supports in CSS om echt verschil te maken tussen nieuwe en oudere browsers.
+
 
 
 13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 2 pntGebruik basic HTML met JS optioneel erbij.
