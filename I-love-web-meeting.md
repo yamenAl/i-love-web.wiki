@@ -96,6 +96,27 @@ It scans the file character by character and tokenizes it into tag names, attrib
 Certain outdated HTML tags such as <blink> don't work anymore with current browsers.
 ***
 
+# Ischa 
+Many people only think of disabilities as something serious or visible, but actually, everyone has some kind of limitation at different times — physical, cognitive, motor, or visual.
+
+What I learned:
+You can improve websites' accessibility with straightforward methods:
+
+Proper HTML and appropriate heading structure are employed
+
+Ensure that there is sufficient contrast between text and background
+
+Add focus styles so users are able to navigate with their keyboard
+
+How do we test accessibility most simply?
+Test your site with your keyboard.
+
+Main message:
+Accessibility is not hard — you just have to think about it at the start. When we all code proper HTML, we could get the web usable by everyone.
+
+
+***
+
 
 # Kalok Yeung
 
